@@ -1,0 +1,383 @@
+aid: hightouch
+name: Hightouch
+description: Hightouch is a composable Customer Data Platform (CDP) and agentic marketing platform that
+  activates data directly from cloud warehouses and lakehouses such as Snowflake, BigQuery, Databricks
+  and Redshift to more than 290 SaaS destinations, without copying or storing customer data. The platform
+  covers Reverse ETL, Customer Studio audience building and journey orchestration, identity resolution,
+  first-party event collection with SDKs for web and mobile, real-time personalization, AI Decisioning,
+  Match Booster and an Ad Studio for advertising creative. Developers get a bearer-authenticated REST
+  API at https://api.hightouch.com/api/v1 covering sources, models, destinations, syncs and runs, campaigns,
+  decision-engine flows, event contracts and identity graphs, plus an `ht` CLI, Git Sync for version-controlled
+  resource YAML, workspace environments with approval flows, a public documentation MCP server, and an
+  A2A agent card for the Hightouch Marketing Agent.
+type: Index
+deliveryModel:
+  model: saas
+  open_source: false
+  commercial: true
+  callable_host: true
+  label: Hosted service · you call their endpoint
+  confidence: high
+  source:
+  - openapi
+  - pricing
+  generated: '2026-08-28'
+  method: derived
+accessModel:
+  pricing: free
+  onboarding: self-serve
+  trial: false
+  try_now: true
+  public: false
+  gated: none
+  gated_source:
+  - onboarding
+  label: Free · Self-serve signup
+  confidence: high
+  source:
+  - plans
+  - authentication
+  - scopes
+  - rate-limits
+  - security
+  - sandbox
+  generated: '2026-12-07'
+  method: derived
+image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/hightouch.png
+tags:
+- CDP
+- Data Activation
+- Reverse ETL
+- Audience Management
+- Identity Resolution
+- Event Collection
+- Marketing
+- Advertising
+- AI Agents
+- Data Warehouse
+- A2A
+- Customer Data Platform
+url: https://raw.githubusercontent.com/api-evangelist/hightouch/refs/heads/main/apis.yml
+created: '2026-03-27'
+modified: '2026-08-13'
+specificationVersion: '0.23'
+apis:
+- aid: hightouch:hightouch-sources-api
+  name: Hightouch Sources API
+  description: Warehouse and database sources Hightouch reads from.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Sources
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-sources-api-openapi.yml
+  - type: Documentation
+    url: https://hightouch.com/docs
+  - type: APIReference
+    url: https://hightouch.com/docs/api-reference
+  - type: GettingStarted
+    url: https://hightouch.com/docs/getting-started/welcome
+  - type: Overlay
+    url: overlays/hightouch-api-overlay.yaml
+- aid: hightouch:hightouch-models-api
+  name: Hightouch Models API
+  description: Model definitions (SQL, table, dbt, visual) over a source.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Models
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-models-api-openapi.yml
+  - type: Documentation
+    url: https://hightouch.com/docs
+  - type: APIReference
+    url: https://hightouch.com/docs/api-reference
+  - type: GettingStarted
+    url: https://hightouch.com/docs/getting-started/welcome
+  - type: Overlay
+    url: overlays/hightouch-api-overlay.yaml
+- aid: hightouch:hightouch-destinations-api
+  name: Hightouch Destinations API
+  description: Destination connectors receiving synced data.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Destination
+  tags_raw:
+  - Destinations
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-destinations-api-openapi.yml
+  - type: Documentation
+    url: https://hightouch.com/docs
+  - type: APIReference
+    url: https://hightouch.com/docs/api-reference
+  - type: GettingStarted
+    url: https://hightouch.com/docs/getting-started/welcome
+  - type: Overlay
+    url: overlays/hightouch-api-overlay.yaml
+- aid: hightouch:hightouch-syncs-api
+  name: Hightouch Syncs API
+  description: Syncs, sync runs, sync sequences and their triggers.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Sync
+  tags_raw:
+  - Syncs
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-syncs-api-openapi.yml
+  - type: Documentation
+    url: https://hightouch.com/docs
+  - type: APIReference
+    url: https://hightouch.com/docs/api-reference
+  - type: GettingStarted
+    url: https://hightouch.com/docs/getting-started/welcome
+  - type: Overlay
+    url: overlays/hightouch-api-overlay.yaml
+- aid: hightouch:hightouch-campaigns-api
+  name: Hightouch Campaigns API
+  description: >-
+    Trigger a campaign send to handle- or profile-based recipients and read back per-send status.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Campaigns
+  - Marketing
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-campaigns-api-openapi.yml
+  - type: Documentation
+    url: https://hightouch.com/docs
+  - type: APIReference
+    url: https://hightouch.com/docs/api-reference
+  - type: GettingStarted
+    url: https://hightouch.com/docs/getting-started/welcome
+  - type: Overlay
+    url: overlays/hightouch-api-overlay.yaml
+- aid: hightouch:hightouch-events-api
+  name: Hightouch Events API
+  description: First-party event governance — event contracts and event domains.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Event
+  - Governance
+  tags_raw:
+  - Events
+  - Governance
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-events-api-openapi.yml
+  - type: Documentation
+    url: https://hightouch.com/docs
+  - type: APIReference
+    url: https://hightouch.com/docs/api-reference
+  - type: GettingStarted
+    url: https://hightouch.com/docs/getting-started/welcome
+  - type: Overlay
+    url: overlays/hightouch-api-overlay.yaml
+- aid: hightouch:hightouch-decision-engine-api
+  name: Hightouch Decision Engine API
+  description: The Decision Engine API from Hightouch — 5 operation(s) for decision engine.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Decision Engine
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-decision-engine-api-openapi.yml
+  - type: Documentation
+    url: https://hightouch.com/docs
+  - type: APIReference
+    url: https://hightouch.com/docs/api-reference
+  - type: GettingStarted
+    url: https://hightouch.com/docs/getting-started/welcome
+- aid: hightouch:hightouch-id-graphs-api
+  name: Hightouch Id Graphs API
+  description: The Id Graphs API from Hightouch — 1 operation(s) for id graphs.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Id Graphs
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-id-graphs-api-openapi.yml
+  - type: Documentation
+    url: https://hightouch.com/docs
+  - type: APIReference
+    url: https://hightouch.com/docs/api-reference
+  - type: GettingStarted
+    url: https://hightouch.com/docs/getting-started/welcome
+- aid: hightouch:hightouch-idr-api
+  name: Hightouch Idr API
+  description: The Idr API from Hightouch — 4 operation(s) for idr.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - IDR
+  tags_raw:
+  - Idr
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-idr-api-openapi.yml
+  - type: Documentation
+    url: https://hightouch.com/docs
+  - type: APIReference
+    url: https://hightouch.com/docs/api-reference
+  - type: GettingStarted
+    url: https://hightouch.com/docs/getting-started/welcome
+- aid: hightouch:hightouch-sync-sequences-api
+  name: Hightouch Sync Sequences API
+  description: The Sync Sequences API from Hightouch — 2 operation(s) for sync sequences.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Sync Sequences
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-sync-sequences-api-openapi.yml
+  - type: Documentation
+    url: https://hightouch.com/docs
+  - type: APIReference
+    url: https://hightouch.com/docs/api-reference
+  - type: GettingStarted
+    url: https://hightouch.com/docs/getting-started/welcome
+- aid: hightouch:hightouch-signups-api
+  name: Hightouch Signups API
+  description: The Signups API from Hightouch — 1 operation(s) for signups.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Signups
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-signups-api-openapi.yml
+- aid: hightouch:hightouch-sync-templates-api
+  name: Hightouch Sync Templates API
+  description: The Sync Templates API from Hightouch — 2 operation(s) for sync templates.
+  humanURL: https://hightouch.com/docs/developer-tools/api-guide
+  baseURL: https://api.hightouch.com/api/v1
+  tags:
+  - Sync Templates
+  properties:
+  - type: OpenAPI
+    url: openapi/hightouch-sync-templates-api-openapi.yml
+common:
+- type: CapabilityMap
+  url: capabilities/hightouch-capability-edges.yml
+  name: Hightouch Business Capability Map
+- type: Website
+  url: https://hightouch.com/
+- type: DeveloperPortal
+  url: https://hightouch.com/docs/developer-tools/api-guide
+- type: Documentation
+  url: https://hightouch.com/docs
+- type: APIReference
+  url: https://hightouch.com/docs/api-reference
+- type: GettingStarted
+  url: https://hightouch.com/docs/getting-started/welcome
+- type: Blog
+  url: https://hightouch.com/blog
+- type: Pricing
+  url: https://hightouch.com/pricing
+- type: SignUp
+  url: https://app.hightouch.com/signup
+- type: Login
+  url: https://app.hightouch.com/login
+- type: TermsOfService
+  url: https://hightouch.com/terms-of-service
+- type: PrivacyPolicy
+  url: https://hightouch.com/privacy-policy
+- type: GitHubOrganization
+  url: https://github.com/hightouchio
+- type: LinkedIn
+  url: https://www.linkedin.com/company/hightouchio
+- type: Integrations
+  url: https://hightouch.com/integrations
+- type: StatusPage
+  url: https://status.hightouch.io
+- type: Compliance
+  url: https://hightouch.com/platform/security
+- type: TrustCenter
+  url: security/hightouch-trust-center.yml
+- type: DomainSecurity
+  url: security/hightouch-domain-security.yml
+- type: Authentication
+  url: authentication/hightouch-authentication.yml
+- type: OAuthScopes
+  url: scopes/hightouch-scopes.yml
+- type: Conventions
+  url: conventions/hightouch-conventions.yml
+- type: Conformance
+  url: conformance/hightouch-conformance.yml
+- type: ErrorCatalog
+  url: errors/hightouch-problem-types.yml
+- type: ErrorCodes
+  url: errors/hightouch-error-codes.yml
+- type: Lifecycle
+  url: lifecycle/hightouch-lifecycle.yml
+- type: DataModel
+  url: data-model/hightouch-data-model.yml
+- type: Packages
+  url: packages/hightouch-packages.yml
+- type: SDKs
+  url: packages/hightouch-packages.yml
+- type: CLI
+  url: cli/hightouch-cli.yml
+- type: Components
+  url: components/hightouch-components.yml
+- type: Sandbox
+  url: sandbox/hightouch-sandbox.yml
+- type: Webhooks
+  url: asyncapi/hightouch-webhooks.yml
+- type: WellKnown
+  url: well-known/hightouch-well-known.yml
+- type: MCPServer
+  url: mcp/hightouch-mcp.yml
+- type: ToolCrosswalk
+  url: mcp/hightouch-tool-crosswalk.yml
+- type: AgentCard
+  url: a2a/hightouch-a2a.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: AgenticAccess
+  url: agentic-access/hightouch-agentic-access.yml
+- type: LLMsTxt
+  url: llms/hightouch-llms.txt
+- type: Plans
+  url: plans/hightouch-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/hightouch-rate-limits.yml
+- type: FinOps
+  url: finops/hightouch-finops.yml
+- type: Overlay
+  url: overlays/hightouch-api-overlay.yaml
+- type: UsageTerms
+  url: terms/hightouch-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/hightouch-privacy-policy.yml
+- type: Attestations
+  url: compliance/hightouch-compliance.yml
+- type: Eligibility
+  url: eligibility/hightouch-eligibility.yml
+integrations:
+- name: California Consumer Privacy Act (CCPA) Opt-Out
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+x-enrichment:
+  date: '2026-08-13'
+  status: enriched
+  artifacts_added: 36
+  pass: local-v1
+x-a2a:
+  verified: true
+  probed: '2026-09-26'
+  url: "https://api.hightouch.com/.well-known/agent-card.json"
+  grade: "conformant"
+  protocol_version: "0.3.0"
+  control: 404
